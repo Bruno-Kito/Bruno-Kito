@@ -156,11 +156,15 @@ Cursos complementares em Excel, Power Query, Pandas, NumPy, inteligência artifi
 
 ### 📚 Hackers do Bem
 
-**Formação em Cibersegurança – Nivelamento**
+**Formação em Cibersegurança – Nivelamento (80h)**
 
-![Status](https://img.shields.io/badge/Status-Em_andamento-EAB308?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Concluído-22C55E?style=flat-square)
 
-Formação complementar voltada aos fundamentos de cibersegurança, arquitetura de computadores, redes, sistemas operacionais e programação.
+Concluído em dezembro de 2026.
+
+Formação complementar voltada aos fundamentos de cibersegurança, arquitetura de computadores, redes, sistemas operacionais, lógica de programação e desenvolvimento de scripts.
+
+[🔗 Consultar certificado](https://ava.hackersdobem.org.br/mod/customcert/verify_certificate.php?code=GsbEzHvuNQ&qrcode=1&contextid=366)
 
 ---
 
